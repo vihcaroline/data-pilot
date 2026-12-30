@@ -1,0 +1,17 @@
+# Arquivos com informações secretas
+.env
+.env.*
+
+# Ambiente virtual Python
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Configurações locais
+.vscode/
+.env.example
+
+!.env.example
