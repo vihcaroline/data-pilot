@@ -64,13 +64,13 @@ Data Pilot/
 **1. Clone o repositório**
 
 ```bash
-git clone URL_DO_REPOSITORIO
+git clone https://github.com/vihcaroline/data-pilot.git
 ```
 
 **2. Acesse a pasta**
 
 ```bash
-cd NOME_DO_REPOSITORIO
+cd data-pilot
 ```
 
 **3. Crie um ambiente virtual**
@@ -178,13 +178,13 @@ The application allows users to visualize results, identify patterns, and ask qu
 **1. Clone the repository**
 
 ```bash
-git clone REPOSITORY_URL
+git clone https://github.com/vihcaroline/data-pilot.git
 ```
 
 **2. Access the project folder**
 
 ```bash
-cd REPOSITORY_NAME
+cd data-pilot
 ```
 
 **3. Create a virtual environment**
